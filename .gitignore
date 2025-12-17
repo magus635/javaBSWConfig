@@ -1,0 +1,12 @@
+target/
+*.class
+*.log
+.DS_Store
+.vscode/
+bin/
+*.iml
+.idea/
+validation_output.txt
+gen_test/
+sources.txt
+sources_clean.txt

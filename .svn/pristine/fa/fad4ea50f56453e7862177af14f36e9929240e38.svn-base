@@ -1,0 +1,10 @@
+package com.tongxin.swtools.model.parameter;
+
+import com.tongxin.swtools.model.ParameterValue;
+
+public interface ParameterAttribute {
+    public boolean isNumerical();
+    public boolean isTextual();
+    public String  getDisplayValue(String rawValue);
+    public void  setRawValue(ParameterValue parameterValue, String displayValue);
+}

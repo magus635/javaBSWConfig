@@ -1,0 +1,21 @@
+package com.tongxin.swtools.model.parameter;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class EnumerationParamDef extends ParameterDef{
+    List<String> literals = new ArrayList<>();
+
+    public EnumerationParamDef(String defName) {
+        super(defName);
+    }
+    
+    public void putEnumeration(String enumItem){
+        literals.add(enumItem);
+    }
+
+    public List<String> getEnumerations() {
+        return literals;
+    }
+
+}

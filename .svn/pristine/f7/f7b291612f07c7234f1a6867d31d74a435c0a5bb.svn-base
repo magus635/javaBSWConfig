@@ -1,0 +1,18 @@
+package com.tongxin.swtools.model.parameter;
+
+
+public class FloatParamDef extends NationalNumberDef{
+
+    public FloatParamDef(String defName) {
+        super(defName);
+    }
+
+    @Override
+    public String getDisplayValue(String rawValue) {
+        String formatValue = rawValue;
+        if (formatValue.equals("0")){
+            formatValue = "0.0";
+        }
+        return formatValue;
+    }
+}

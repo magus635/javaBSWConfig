@@ -1,0 +1,15 @@
+package com.tongxin.swtools.model.parameter;
+
+import com.tongxin.swtools.model.attribute.BooleanAttr;
+
+
+public class BooleanParamDef extends ParameterDef{
+    public BooleanParamDef(String defName) {
+        super(defName);
+        super.attributeValue = 1;
+    }
+    @Override
+    public String getDisplayValue(String rawValue) {
+        return rawValue;
+    }
+}
